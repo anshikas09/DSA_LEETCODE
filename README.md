@@ -679,6 +679,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0827-making-a-large-island) |
+| [0886-possible-bipartition](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1192-critical-connections-in-a-network](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1192-critical-connections-in-a-network) |
@@ -743,6 +744,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0802-find-eventual-safe-states) |
 | [0827-making-a-large-island](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0827-making-a-large-island) |
+| [0886-possible-bipartition](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0886-possible-bipartition) |
 | [0994-rotting-oranges](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -759,6 +761,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0778-swim-in-rising-water](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0778-swim-in-rising-water) |
 | [0785-is-graph-bipartite](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0827-making-a-large-island](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0827-making-a-large-island) |
+| [0886-possible-bipartition](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1020-number-of-enclaves](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1020-number-of-enclaves) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -772,6 +775,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0785-is-graph-bipartite](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0785-is-graph-bipartite) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0802-find-eventual-safe-states](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0802-find-eventual-safe-states) |
+| [0886-possible-bipartition](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [1192-critical-connections-in-a-network](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1192-critical-connections-in-a-network) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1319-number-of-operations-to-make-network-connected) |
@@ -794,10 +798,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0886-possible-bipartition) |
 ## Bipartite Graph
 |  |
 | ------- |
 | [0785-is-graph-bipartite](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0785-is-graph-bipartite) |
+| [0886-possible-bipartition](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0886-possible-bipartition) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 ## Topological Sort
 |  |
