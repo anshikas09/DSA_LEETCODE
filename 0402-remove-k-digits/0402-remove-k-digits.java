@@ -1,11 +1,11 @@
 class Solution {
     public String removeKdigits(String num, int k) {
-        Stack<Character> st= new Stack<>();
-        StringBuilder sb= new StringBuilder();
-        int n=num.length();
+        int n= num.length();
+        Stack<Character> st = new Stack<>();
+        StringBuilder sb = new StringBuilder();
         for(int i=0;i<n;i++){
             char ch = num.charAt(i);
-            while(!st.isEmpty() && ch < st.peek() && k>0) {
+            while(!st.isEmpty() && ch < st.peek() && k>0){
                 st.pop();
                 k--;
             }
