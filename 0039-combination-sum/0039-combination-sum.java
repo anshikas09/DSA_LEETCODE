@@ -1,20 +1,20 @@
 class Solution {
-    public List<List<Integer>> combinationSum(int[] arr, int target) {
+    public List<List<Integer>> combinationSum(int[] candidates, int target) {
         List<List<Integer>> ans = new ArrayList<>();
-        Arrays.sort(arr);
-        int n = arr.length;
-        solve(0,n,ans,target,new ArrayList<>(),arr);
+        Arrays.sort(candidates);
+        int n = candidates.length;
+        solve(candidates,n,0,target,ans,new ArrayList<>());
         return ans;
     }
-    private void solve(int idx,int n , List<List<Integer>> ans, int t, List<Integer> temp,int[]arr){
+    public void solve(int[]arr, int n, int idx, int t, List<List<Integer>> ans, ArrayList<Integer>temp){
         if(t<0) return;
         if(t==0){
             ans.add(new ArrayList<>(temp));
             return;
         }
-        for(int i=idx;i<n;i++){
+        for(int i=idx; i<n; i++){
             temp.add(arr[i]);
-            solve(i,n,ans,t-arr[i],temp,arr);
+            solve(arr,n,i,t-arr[i],ans,temp);
             temp.remove(temp.size()-1);
         }
     }
