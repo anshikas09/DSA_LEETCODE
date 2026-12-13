@@ -5,8 +5,10 @@ class Solution {
         int j=n-1;
         while(i>=0 && j>=0){
             if(a[i]>=b[j]) a[idx--]=a[i--];
-            else a[idx--] =b[j--];
+            else a[idx--]=b[j--];
         }
-        while(j>=0) a[idx--]=b[j--];
+        while(j>=0){
+            a[idx--]=b[j--];
+        }
     }
 }
