@@ -4,28 +4,28 @@ class Solution {
         int st=0;
         int max=1;
         for(int i=1;i<n;i++){
-            int r=i-1;
-            int l=i+1;
-            while(r>=0 && l<n && s.charAt(r)==s.charAt(l)){
-                if(l-r+1>max){
-                    max=l-r+1;
-                    st=r;
+            int l=i-1;
+            int r=i+1;
+            while(l>=0 && r<n && s.charAt(l)==s.charAt(r)){
+                if(r-l+1>max){
+                    max=r-l+1;
+                    st=l;
                 }
-                l++;
-                r--;
+                l--;
+                r++;
             }
-
-            r=i-1;
-            l=i;
-            while(r>=0 && l<n && s.charAt(r)==s.charAt(l)){
-                if(l-r+1>max){
-                    max=l-r+1;
-                    st=r;
+            l=i-1;
+            r=i;
+            while(l>=0 && r<n && s.charAt(l)==s.charAt(r)){
+                if(r-l+1>max){
+                    max=r-l+1;
+                    st=l;
                 }
-                l++;
-                r--;
+                l--;
+                r++;
             }
         }
         return s.substring(st,st+max);
+    
     }
 }
