@@ -108,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0875-koko-eating-bananas](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0875-koko-eating-bananas) |
 | [0881-boats-to-save-people](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0904-fruit-into-baskets) |
+| [0905-sort-array-by-parity](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [0918-maximum-sum-circular-subarray](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0918-maximum-sum-circular-subarray) |
 | [0930-binary-subarrays-with-sum](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0930-binary-subarrays-with-sum) |
 | [0977-squares-of-a-sorted-array](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
@@ -429,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0646-maximum-length-of-pair-chain](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0646-maximum-length-of-pair-chain) |
 | [0721-accounts-merge](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0721-accounts-merge) |
 | [0881-boats-to-save-people](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0881-boats-to-save-people) |
+| [0905-sort-array-by-parity](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1048-longest-string-chain](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1048-longest-string-chain) |
 | [1051-height-checker](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1051-height-checker) |
@@ -477,6 +479,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0845-longest-mountain-in-array](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0845-longest-mountain-in-array) |
 | [0876-middle-of-the-linked-list](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0876-middle-of-the-linked-list) |
 | [0881-boats-to-save-people](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0881-boats-to-save-people) |
+| [0905-sort-array-by-parity](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0905-sort-array-by-parity) |
 | [0925-long-pressed-name](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0925-long-pressed-name) |
 | [0977-squares-of-a-sorted-array](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0977-squares-of-a-sorted-array) |
 | [1048-longest-string-chain](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1048-longest-string-chain) |
