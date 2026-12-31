@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/anshikas09/DSA_LEETCODE/tree/master/2029-stone-game-ix) |
+| [2059-minimum-operations-to-convert-number](https://github.com/anshikas09/DSA_LEETCODE/tree/master/2059-minimum-operations-to-convert-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anshikas09/DSA_LEETCODE/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/anshikas09/DSA_LEETCODE/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/anshikas09/DSA_LEETCODE/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
@@ -802,6 +803,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1462-course-schedule-iv](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1462-course-schedule-iv) |
 | [1631-path-with-minimum-effort](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1631-path-with-minimum-effort) |
 | [1905-count-sub-islands](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1905-count-sub-islands) |
+| [2059-minimum-operations-to-convert-number](https://github.com/anshikas09/DSA_LEETCODE/tree/master/2059-minimum-operations-to-convert-number) |
 ## Union-Find
 |  |
 | ------- |
