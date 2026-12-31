@@ -726,6 +726,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1192-critical-connections-in-a-network](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1192-critical-connections-in-a-network) |
 | [1254-number-of-closed-islands](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1376-time-needed-to-inform-all-employees](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1376-time-needed-to-inform-all-employees) |
 | [1462-course-schedule-iv](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1462-course-schedule-iv) |
 | [1631-path-with-minimum-effort](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1631-path-with-minimum-effort) |
 | [1905-count-sub-islands](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1905-count-sub-islands) |
@@ -800,6 +801,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1091-shortest-path-in-binary-matrix](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1254-number-of-closed-islands) |
 | [1319-number-of-operations-to-make-network-connected](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1319-number-of-operations-to-make-network-connected) |
+| [1376-time-needed-to-inform-all-employees](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1376-time-needed-to-inform-all-employees) |
 | [1462-course-schedule-iv](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1462-course-schedule-iv) |
 | [1631-path-with-minimum-effort](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1631-path-with-minimum-effort) |
 | [1905-count-sub-islands](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1905-count-sub-islands) |
@@ -1127,6 +1129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/anshikas09/DSA_LEETCODE/tree/master/0543-diameter-of-binary-tree) |
+| [1376-time-needed-to-inform-all-employees](https://github.com/anshikas09/DSA_LEETCODE/tree/master/1376-time-needed-to-inform-all-employees) |
 ## Binary Tree
 |  |
 | ------- |
